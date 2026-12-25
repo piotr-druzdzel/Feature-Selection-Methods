@@ -1,0 +1,666 @@
+{
+  "synthetic": {
+    "rows": 2000,
+    "features": 22
+  },
+  "recovery": {
+    "ANOVA F": {
+      "strong": 1.0,
+      "medium": 1.0,
+      "yes_no": 1.0,
+      "u_shape": 0.1,
+      "xor_a": 0.4,
+      "xor_b": 0.2,
+      "strong_copy": 1.0,
+      "medium_copy": 1.0,
+      "noise_category": 0.05,
+      "other_noise": 2.25,
+      "signals_found": 3.7,
+      "pair_found": 0.05,
+      "repeats": 2.0,
+      "signals_found_500": 3.5,
+      "noise_above_yes_no": 0.0,
+      "seconds": 0.0008
+    },
+    "Chi-squared, by statistic": {
+      "strong": 1.0,
+      "medium": 1.0,
+      "yes_no": 1.0,
+      "u_shape": 1.0,
+      "xor_a": 0.15,
+      "xor_b": 0.05,
+      "strong_copy": 1.0,
+      "medium_copy": 1.0,
+      "noise_category": 1.0,
+      "other_noise": 0.8,
+      "signals_found": 4.2,
+      "pair_found": 0.0,
+      "repeats": 2.0,
+      "signals_found_500": 3.95,
+      "noise_above_yes_no": 0.0,
+      "seconds": 0.042
+    },
+    "Chi-squared, by p-value": {
+      "strong": 1.0,
+      "medium": 1.0,
+      "yes_no": 1.0,
+      "u_shape": 1.0,
+      "xor_a": 0.25,
+      "xor_b": 0.1,
+      "strong_copy": 1.0,
+      "medium_copy": 1.0,
+      "noise_category": 0.15,
+      "other_noise": 1.5,
+      "signals_found": 4.35,
+      "pair_found": 0.0,
+      "repeats": 2.0,
+      "signals_found_500": 4.1,
+      "noise_above_yes_no": 0.0,
+      "seconds": 0.0394
+    },
+    "Mutual information": {
+      "strong": 1.0,
+      "medium": 1.0,
+      "yes_no": 0.6,
+      "u_shape": 1.0,
+      "xor_a": 0.2,
+      "xor_b": 0.05,
+      "strong_copy": 1.0,
+      "medium_copy": 0.8,
+      "noise_category": 1.0,
+      "other_noise": 1.35,
+      "signals_found": 3.85,
+      "pair_found": 0.0,
+      "repeats": 1.8,
+      "signals_found_500": 3.7,
+      "noise_above_yes_no": 1.2,
+      "seconds": 0.0477
+    },
+    "mRMR": {
+      "strong": 0.5,
+      "medium": 0.7,
+      "yes_no": 0.9,
+      "u_shape": 1.0,
+      "xor_a": 0.35,
+      "xor_b": 0.25,
+      "strong_copy": 0.5,
+      "medium_copy": 0.3,
+      "noise_category": 1.0,
+      "other_noise": 2.5,
+      "signals_found": 4.5,
+      "pair_found": 0.1,
+      "repeats": 0.0,
+      "signals_found_500": 4.35,
+      "noise_above_yes_no": 1.0,
+      "seconds": 0.0488
+    },
+    "ReliefF": {
+      "strong": 1.0,
+      "medium": 1.0,
+      "yes_no": 0.35,
+      "u_shape": 1.0,
+      "xor_a": 0.9,
+      "xor_b": 0.95,
+      "strong_copy": 1.0,
+      "medium_copy": 1.0,
+      "noise_category": 0.3,
+      "other_noise": 0.5,
+      "signals_found": 5.2,
+      "pair_found": 0.85,
+      "repeats": 2.0,
+      "signals_found_500": 4.35,
+      "noise_above_yes_no": 1.6,
+      "seconds": 0.0843
+    },
+    "L1 logistic regression": {
+      "strong": 1.0,
+      "medium": 1.0,
+      "yes_no": 1.0,
+      "u_shape": 0.2,
+      "xor_a": 0.35,
+      "xor_b": 0.15,
+      "strong_copy": 0.4,
+      "medium_copy": 0.45,
+      "noise_category": 0.15,
+      "other_noise": 2.95,
+      "signals_found": 3.7,
+      "pair_found": 0.05,
+      "repeats": 0.85,
+      "signals_found_500": 3.75,
+      "noise_above_yes_no": 0.0,
+      "seconds": 0.0778
+    },
+    "Forward selection, tree": {
+      "strong": 0.85,
+      "medium": 0.6,
+      "yes_no": 0.8,
+      "u_shape": 1.0,
+      "xor_a": 0.0,
+      "xor_b": 0.15,
+      "strong_copy": 0.55,
+      "medium_copy": 0.4,
+      "noise_category": 0.1,
+      "other_noise": 3.55,
+      "signals_found": 3.85,
+      "pair_found": 0.0,
+      "repeats": 0.5,
+      "signals_found_500": 3.4,
+      "noise_above_yes_no": 0.45,
+      "seconds": 1.394
+    },
+    "Recursive elimination, forest": {
+      "strong": 1.0,
+      "medium": 1.0,
+      "yes_no": 0.0,
+      "u_shape": 1.0,
+      "xor_a": 0.95,
+      "xor_b": 0.95,
+      "strong_copy": 1.0,
+      "medium_copy": 1.0,
+      "noise_category": 0.0,
+      "other_noise": 1.1,
+      "signals_found": 4.9,
+      "pair_found": 0.95,
+      "repeats": 2.0,
+      "signals_found_500": 4.05,
+      "noise_above_yes_no": 10.0,
+      "seconds": 2.2314
+    },
+    "Forest, impurity importance": {
+      "strong": 1.0,
+      "medium": 1.0,
+      "yes_no": 0.0,
+      "u_shape": 1.0,
+      "xor_a": 1.0,
+      "xor_b": 0.95,
+      "strong_copy": 1.0,
+      "medium_copy": 1.0,
+      "noise_category": 0.0,
+      "other_noise": 1.05,
+      "signals_found": 4.95,
+      "pair_found": 0.95,
+      "repeats": 2.0,
+      "signals_found_500": 4.3,
+      "noise_above_yes_no": 9.95,
+      "seconds": 0.2455
+    },
+    "Forest, permutation importance": {
+      "strong": 1.0,
+      "medium": 0.95,
+      "yes_no": 1.0,
+      "u_shape": 1.0,
+      "xor_a": 1.0,
+      "xor_b": 1.0,
+      "strong_copy": 0.95,
+      "medium_copy": 0.7,
+      "noise_category": 0.0,
+      "other_noise": 0.4,
+      "signals_found": 6.0,
+      "pair_found": 1.0,
+      "repeats": 1.6,
+      "signals_found_500": 4.75,
+      "noise_above_yes_no": 0.0,
+      "seconds": 1.0886
+    },
+    "Picked at random": {
+      "strong": 0.3604,
+      "medium": 0.364,
+      "yes_no": 0.3696,
+      "u_shape": 0.3574,
+      "xor_a": 0.3598,
+      "xor_b": 0.3712,
+      "strong_copy": 0.3608,
+      "medium_copy": 0.3528,
+      "noise_category": 0.3762,
+      "other_noise": 4.7278,
+      "signals_found": 2.6618,
+      "pair_found": 0.1166,
+      "repeats": 0.2342,
+      "signals_found_500": null,
+      "noise_above_yes_no": null,
+      "seconds": null
+    }
+  },
+  "prediction": {
+    "k-nearest neighbours": {
+      "All features": {
+        "0": 0.7719,
+        "10": 0.7448,
+        "30": 0.7057,
+        "100": 0.6504,
+        "300": 0.5982
+      },
+      "8 by ANOVA F": {
+        "0": 0.741,
+        "10": 0.7302,
+        "30": 0.7169,
+        "100": 0.7182,
+        "300": 0.7161
+      },
+      "8 by forest impurity": {
+        "0": 0.7959,
+        "10": 0.788,
+        "30": 0.7438,
+        "100": 0.7512,
+        "300": 0.7491
+      },
+      "6 true signals": {
+        "0": 0.8203,
+        "10": 0.821,
+        "30": 0.8229,
+        "100": 0.8212,
+        "300": 0.8233
+      },
+      "8 by ANOVA F, draws won": {
+        "0": 2,
+        "10": 3,
+        "30": 9,
+        "100": 10,
+        "300": 10
+      },
+      "8 by forest impurity, draws won": {
+        "0": 10,
+        "10": 10,
+        "30": 10,
+        "100": 10,
+        "300": 10
+      }
+    },
+    "Logistic regression": {
+      "All features": {
+        "0": 0.7481,
+        "10": 0.7452,
+        "30": 0.7389,
+        "100": 0.7236,
+        "300": 0.6851
+      },
+      "8 by ANOVA F": {
+        "0": 0.7485,
+        "10": 0.7476,
+        "30": 0.746,
+        "100": 0.7463,
+        "300": 0.7439
+      },
+      "8 by forest impurity": {
+        "0": 0.7288,
+        "10": 0.7278,
+        "30": 0.7272,
+        "100": 0.7376,
+        "300": 0.7406
+      },
+      "6 true signals": {
+        "0": 0.749,
+        "10": 0.7493,
+        "30": 0.7487,
+        "100": 0.7502,
+        "300": 0.7504
+      },
+      "8 by ANOVA F, draws won": {
+        "0": 6,
+        "10": 10,
+        "30": 10,
+        "100": 10,
+        "300": 10
+      },
+      "8 by forest impurity, draws won": {
+        "0": 0,
+        "10": 0,
+        "30": 0,
+        "100": 9,
+        "300": 10
+      }
+    },
+    "Gradient boosting": {
+      "All features": {
+        "0": 0.8385,
+        "10": 0.8172,
+        "30": 0.7892,
+        "100": 0.7721,
+        "300": 0.7607
+      },
+      "8 by ANOVA F": {
+        "0": 0.7415,
+        "10": 0.7185,
+        "30": 0.696,
+        "100": 0.7004,
+        "300": 0.6983
+      },
+      "8 by forest impurity": {
+        "0": 0.8218,
+        "10": 0.8107,
+        "30": 0.7487,
+        "100": 0.7534,
+        "300": 0.7452
+      },
+      "6 true signals": {
+        "0": 0.8425,
+        "10": 0.8428,
+        "30": 0.8394,
+        "100": 0.8381,
+        "300": 0.8419
+      },
+      "8 by ANOVA F, draws won": {
+        "0": 0,
+        "10": 0,
+        "30": 0,
+        "100": 0,
+        "300": 0
+      },
+      "8 by forest impurity, draws won": {
+        "0": 0,
+        "10": 7,
+        "30": 2,
+        "100": 1,
+        "300": 1
+      }
+    }
+  },
+  "patients": {
+    "rows": 286,
+    "recurrences": 85,
+    "recurrence_share": 0.2972,
+    "same_profile": 39,
+    "chi_squared": {
+      "deg_malig": {
+        "statistic": 31.694956,
+        "dof": 2,
+        "p_value": 0.0
+      },
+      "node_caps": {
+        "statistic": 22.691712,
+        "dof": 2,
+        "p_value": 1.2e-05
+      },
+      "inv_nodes": {
+        "statistic": 28.79975,
+        "dof": 6,
+        "p_value": 6.6e-05
+      },
+      "irradiat": {
+        "statistic": 10.754185,
+        "dof": 1,
+        "p_value": 0.00104
+      },
+      "tumor_size": {
+        "statistic": 17.915746,
+        "dof": 10,
+        "p_value": 0.056402
+      },
+      "breast_quad": {
+        "statistic": 5.871095,
+        "dof": 5,
+        "p_value": 0.318965
+      },
+      "breast": {
+        "statistic": 0.983643,
+        "dof": 1,
+        "p_value": 0.321301
+      },
+      "age": {
+        "statistic": 3.997739,
+        "dof": 5,
+        "p_value": 0.549741
+      },
+      "menopause": {
+        "statistic": 0.79146,
+        "dof": 2,
+        "p_value": 0.673188
+      }
+    }
+  },
+  "real": {
+    "k-nearest neighbours": {
+      "by_size": {
+        "1": 0.5727,
+        "2": 0.6622,
+        "3": 0.6913,
+        "4": 0.6964,
+        "5": 0.6863,
+        "6": 0.6766,
+        "7": 0.671,
+        "8": 0.6721,
+        "9": 0.6539
+      },
+      "spread_all": 0.0578,
+      "tuned": 0.6731,
+      "gain": 0.0192,
+      "low": -0.0486,
+      "high": 0.0871,
+      "better": 14,
+      "worse": 11,
+      "folds": 25,
+      "leaky_4": 0.6936
+    },
+    "Logistic regression": {
+      "by_size": {
+        "1": 0.6508,
+        "2": 0.6811,
+        "3": 0.6952,
+        "4": 0.702,
+        "5": 0.6951,
+        "6": 0.6807,
+        "7": 0.6717,
+        "8": 0.6714,
+        "9": 0.6679
+      },
+      "spread_all": 0.0765,
+      "tuned": 0.6812,
+      "gain": 0.0133,
+      "low": -0.0348,
+      "high": 0.0615,
+      "better": 15,
+      "worse": 9,
+      "folds": 25,
+      "leaky_4": 0.7011
+    },
+    "Gradient boosting": {
+      "by_size": {
+        "1": 0.6508,
+        "2": 0.6993,
+        "3": 0.6806,
+        "4": 0.6871,
+        "5": 0.655,
+        "6": 0.6345,
+        "7": 0.6331,
+        "8": 0.6419,
+        "9": 0.6564
+      },
+      "spread_all": 0.0737,
+      "tuned": 0.6768,
+      "gain": 0.0204,
+      "low": -0.0461,
+      "high": 0.0869,
+      "better": 14,
+      "worse": 10,
+      "folds": 25,
+      "leaky_4": 0.6854
+    }
+  },
+  "leakage": {
+    "20": {
+      "before_mean": 0.489,
+      "before_min": 0.37,
+      "before_max": 0.58,
+      "inside_mean": 0.489,
+      "inside_min": 0.37,
+      "inside_max": 0.58
+    },
+    "50": {
+      "before_mean": 0.6285,
+      "before_min": 0.55,
+      "before_max": 0.69,
+      "inside_mean": 0.517,
+      "inside_min": 0.41,
+      "inside_max": 0.59
+    },
+    "100": {
+      "before_mean": 0.6955,
+      "before_min": 0.62,
+      "before_max": 0.78,
+      "inside_mean": 0.53,
+      "inside_min": 0.41,
+      "inside_max": 0.63
+    },
+    "300": {
+      "before_mean": 0.7725,
+      "before_min": 0.65,
+      "before_max": 0.85,
+      "inside_mean": 0.5065,
+      "inside_min": 0.41,
+      "inside_max": 0.61
+    },
+    "1000": {
+      "before_mean": 0.828,
+      "before_min": 0.74,
+      "before_max": 0.89,
+      "inside_mean": 0.5105,
+      "inside_min": 0.36,
+      "inside_max": 0.62
+    },
+    "3000": {
+      "before_mean": 0.874,
+      "before_min": 0.81,
+      "before_max": 0.93,
+      "inside_mean": 0.507,
+      "inside_min": 0.34,
+      "inside_max": 0.66
+    },
+    "10000": {
+      "before_mean": 0.898,
+      "before_min": 0.82,
+      "before_max": 0.95,
+      "inside_mean": 0.493,
+      "inside_min": 0.41,
+      "inside_max": 0.58
+    }
+  },
+  "stability": {
+    "Chi-squared, by p-value": {
+      "age": 0.01,
+      "menopause": 0.01,
+      "tumor_size": 0.1,
+      "inv_nodes": 0.98,
+      "node_caps": 0.99,
+      "deg_malig": 0.99,
+      "breast": 0.08,
+      "breast_quad": 0.09,
+      "irradiat": 0.75,
+      "stability": 0.7763
+    },
+    "Mutual information": {
+      "age": 0.02,
+      "menopause": 0.0,
+      "tumor_size": 0.98,
+      "inv_nodes": 0.99,
+      "node_caps": 0.82,
+      "deg_malig": 0.97,
+      "breast": 0.0,
+      "breast_quad": 0.11,
+      "irradiat": 0.11,
+      "stability": 0.8084
+    },
+    "L1 logistic regression": {
+      "age": 0.04,
+      "menopause": 0.24,
+      "tumor_size": 0.31,
+      "inv_nodes": 0.4,
+      "node_caps": 0.54,
+      "deg_malig": 0.74,
+      "breast": 0.11,
+      "breast_quad": 0.45,
+      "irradiat": 0.29,
+      "stability": 0.174
+    },
+    "Forest, impurity importance": {
+      "age": 0.03,
+      "menopause": 0.02,
+      "tumor_size": 0.95,
+      "inv_nodes": 0.56,
+      "node_caps": 0.68,
+      "deg_malig": 0.85,
+      "breast": 0.02,
+      "breast_quad": 0.7,
+      "irradiat": 0.19,
+      "stability": 0.5131
+    },
+    "Forest, permutation importance": {
+      "age": 0.18,
+      "menopause": 0.33,
+      "tumor_size": 0.59,
+      "inv_nodes": 0.56,
+      "node_caps": 0.69,
+      "deg_malig": 0.68,
+      "breast": 0.17,
+      "breast_quad": 0.3,
+      "irradiat": 0.5,
+      "stability": 0.1411
+    }
+  },
+  "coding": {
+    "deg_malig": {
+      "rank_by_counts": 1.0,
+      "best_rank_by_codes": 1.0,
+      "worst_rank_by_codes": 9.0,
+      "best_rank_mi_default": 1.0,
+      "worst_rank_mi_default": 5.0
+    },
+    "node_caps": {
+      "rank_by_counts": 2.0,
+      "best_rank_by_codes": 1.0,
+      "worst_rank_by_codes": 6.0,
+      "best_rank_mi_default": 1.0,
+      "worst_rank_mi_default": 8.0
+    },
+    "inv_nodes": {
+      "rank_by_counts": 3.0,
+      "best_rank_by_codes": 1.0,
+      "worst_rank_by_codes": 9.0,
+      "best_rank_mi_default": 1.0,
+      "worst_rank_mi_default": 6.0
+    },
+    "irradiat": {
+      "rank_by_counts": 4.0,
+      "best_rank_by_codes": 1.0,
+      "worst_rank_by_codes": 6.0,
+      "best_rank_mi_default": 1.0,
+      "worst_rank_mi_default": 8.0
+    },
+    "tumor_size": {
+      "rank_by_counts": 5.0,
+      "best_rank_by_codes": 1.0,
+      "worst_rank_by_codes": 9.0,
+      "best_rank_mi_default": 1.0,
+      "worst_rank_mi_default": 7.0
+    },
+    "breast_quad": {
+      "rank_by_counts": 6.0,
+      "best_rank_by_codes": 2.0,
+      "worst_rank_by_codes": 9.0,
+      "best_rank_mi_default": 3.0,
+      "worst_rank_mi_default": 8.0
+    },
+    "breast": {
+      "rank_by_counts": 7.0,
+      "best_rank_by_codes": 3.0,
+      "worst_rank_by_codes": 9.0,
+      "best_rank_mi_default": 2.0,
+      "worst_rank_mi_default": 8.0
+    },
+    "age": {
+      "rank_by_counts": 8.0,
+      "best_rank_by_codes": 2.0,
+      "worst_rank_by_codes": 9.0,
+      "best_rank_mi_default": 2.0,
+      "worst_rank_mi_default": 9.0
+    },
+    "menopause": {
+      "rank_by_counts": 9.0,
+      "best_rank_by_codes": 3.0,
+      "worst_rank_by_codes": 9.0,
+      "best_rank_mi_default": 4.0,
+      "worst_rank_mi_default": 9.0
+    }
+  },
+  "coding_same_four": 0.269,
+  "seconds": 96
+}
